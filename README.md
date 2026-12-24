@@ -24,4 +24,4 @@ Practice material only; no build or deployment workflow.
 
 Restored public fork of [gitrepo01](https://github.com/shivarajkonnur45/gitrepo01). Original commit history, upstream contributors and any existing licenses remain intact. This documentation does not claim sole authorship or a production deployment.
 
-[Engineering profile and repository directory](https://github.com/shivarajknr1997-hub)
+[Engineering profile and repository directory](https://github.com/shivaraj-cloudops)
